@@ -1,4 +1,4 @@
-**Bienvenidos a la Wiki de Flying Cheap!**
+###Bienvenidos a la Wiki de Flying Cheap!
 El objetivo principal del trabajo era crear una simulación de web para la reserva de vuelos donde el usuario pudiera diseñar su viaje perfecto de acuerdo a unos parámetros. Además, añadir extras a su reserva y hacer el pago utilizando diferentes métodos. 
 El programa está organizado de la siguiente manera: 
 * 4 estructuras donde se incluyen las variables de datos del usuario, de la elección de los vuelos y del método de pago y datos de la tarjeta.
