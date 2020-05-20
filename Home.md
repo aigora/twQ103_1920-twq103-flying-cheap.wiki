@@ -8,9 +8,9 @@ El programa está organizado de la siguiente manera:
 
 
 **El programa funciona de este modo**
-En primer lugar, se da la bienvenida a la página y se proponen dos opciones para continuar: iniciar sesión o registrarse.
 
-https://github.com/elisapelaezp/Imagenes/blob/master/1%20menu%20inicial.PNG?raw=true
+En primer lugar, se da la bienvenida a la página y se proponen dos opciones para continuar: iniciar sesión o registrarse.
+![](https://github.com/elisapelaezp/Imagenes/blob/master/1%20menu%20inicial.PNG?raw=true)
 
 En caso de iniciar sesión unicamente habría que introducir un email válido (con arroba y punto) y la contraseña, en caso de registrarse se pedirán más datos de esta manera:
 *Foto
